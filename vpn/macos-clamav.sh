@@ -219,6 +219,8 @@ get_token
 endpoint.application.clienttype="AnyConnect";
 endpoint.process["freshclam-rel"].exists="true";
 endpoint.process["clamav-rel"].exists="true";
+endpoint.process["clamav-clamd"].exists="true";
+endpoint.process["clamav-freshclam"].exists="true";
 endpoint.anyconnect.platform="mac-intel";
 EOF
 	# real_generic

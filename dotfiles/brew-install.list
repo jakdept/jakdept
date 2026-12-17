@@ -17,6 +17,7 @@ docker
 docker-buildx
 dos2unix
 dpkg
+duti
 e2fsprogs
 entr
 exercism
@@ -41,6 +42,7 @@ ipmitool
 ipmiutil
 jira-cli
 jiratui
+jpeg-xl
 jq
 kubernetes-cli
 kubeseal
@@ -48,6 +50,7 @@ lima-additional-guestagents
 logrotate
 lynx
 macos-trash
+markdownlint-cli2
 mpv
 mtr
 mysql-client
